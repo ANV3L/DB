@@ -3,7 +3,7 @@ FORCE:
 
 
 open_db: FORCE
-	@ sudo -u postgres psql
+	@ sudo -u postgres psql -d dhcp_store
 
 create_db: FORCE
 	sudo -u postgres psql -d postgres -c "CREATE DATABASE dhcp_store;"
@@ -34,3 +34,28 @@ pipeline: drop_db
 pipeline_test: pipeline
 	@ make generate_test_data
 	
+query_1: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/1_lab_query.sql
+query_2: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/2_lab_query.sql
+query_3: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/3_lab_query.sql
+query_4: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/4_lab_query.sql
+query_5: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/5_lab_query.sql
+
+
+trigger_1: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/triggers/1_trigger.sql
+
+trigger_2: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/triggers/2_trigger.sql
+
+
+check_trigger_1: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/bad_query_for_1_trigger_check.sql
+
+check_trigger_2: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/queries/bad_query_for_2_trigger_check.sql
+
