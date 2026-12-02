@@ -59,3 +59,14 @@ check_trigger_1: FORCE
 check_trigger_2: FORCE
 	sudo -u postgres psql -d dhcp_store -f database/tests/bad_query_for_2_trigger_check.sql
 
+procedure_1: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/procedures/1_procedure.sql
+
+procedure_2: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/procedures/2_procedure.sql
+
+check_procedure_1: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/tests/test_for_1_procedure.sql
+
+check_procedure_2: FORCE
+	sudo -u postgres psql -d dhcp_store -f database/tests/test_for_2_procedure.sql
