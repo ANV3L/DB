@@ -34,35 +34,76 @@ COUNTS = {
 
 POOLS_E1 = {
     "comp_name": [
-        "Core i7-14700K", "Ryzen 7 7800X3D", "RTX 4070 OC", "RX 7800 XT", "Fury Beast 32GB", 
-        "Vengeance 32GB", "990 PRO 1TB", "SN850X 1TB", "PK750D 750W", "RM850x 850W",
-        "Core i5-13600K", "Ryzen 5 7600X", "RTX 4080 Super", "RX 7900 XTX", "Dominator Platinum",
-        "Trident Z5 RGB", "T700 2TB", "P5 Plus 2TB", "HX1000i 1000W", "System Power 10",
-        "Pure Power 12 M", "TUF Gaming Z790", "ROG Strix X670E", "MAG B650 Tomahawk", "PRIME H610M-E",
-        "MP500 CPU Cooler", "AK620 Digital", "Peerless Assassin 120", "Liquid Freezer III 360", "H6 Flow RGB",
-        "Lancool 216", "North Charcoal", "O11 Dynamic EVO", "Odyssey G7", "TUF Gaming VG27AQ",
-        "UltraGear 27GP850", "BlackWidow V4", "DeathAdder V3", "G Pro X Superlight", "K70 MAX",
-        "Apex Pro TKL", "Cloud III Wireless", "Virtuoso RGB", "Huntsman V3 Pro", "G915 Lightspeed",
-        "Basilisk V3 Pro", "Viper V2 Pro", "Pro X TKL", "Ornata V3", "Cynosa V2"
+        "Core i9-14900KS", "Core i5-14400F", "Core i3-14100", "Core i7-13700KF", "Core i9-13900K",
+        "Ryzen 9 7950X3D", "Ryzen 9 7900X", "Ryzen 5 7500F", "Ryzen 7 5700X3D", "Ryzen 9 5950X",
+        "Core Ultra 7 265K", "Core Ultra 9 285K", "Core Ultra 5 245K", "Ryzen 7 9800X3D", "Ryzen 9 9950X",
+        "RTX 4090 OC", "RTX 4060 Ti", "RTX 4060 8GB", "RTX 4070 Ti Super", "RTX 4080 16GB",
+        "RX 7600 XT", "RX 7700 XT", "RX 7900 XT", "RX 6600 8GB", "Intel Arc A770",
+        "RTX 5090 ROG", "RTX 5080 Gaming", "RTX 5070 Eagle", "RX 9070 XT", "RX 9080 XTX",
+        "Fury Beast 16GB", "Vengeance RGB 64GB", "Trident Z5 Neo", "Dominator Titanium", "Viper Venom 32GB",
+        "XPG Lancer RGB", "Revenge 32GB DDR5", "Fury Renegade 32GB", "Ballistix Max 16GB", "Value RAM 16GB",
+        "990 PRO 2TB", "SN850X 2TB", "T700 1TB", "P5 Plus 1TB", "980 PRO 1TB",
+        "Crucial T500 2TB", "FireCuda 530 2TB", "Exceria Plus 1TB", "KC3000 2TB", "MP600 Pro 2TB",
+        "PK750D 650W", "RM850x 1000W", "HX1000i 1200W", "Pure Power 12 750W", "System Power 850W",
+        "Toughpower GF3 850W", "SuperNOVA 1000 G6", "Straight Power 12", "Focus GX-850", "RM750e ATX 3.0",
+        "TUF Gaming Z790-Plus", "ROG Strix X670E-E", "MAG B650 Tomahawk WiFi", "PRIME H610M-A", "ROG Maximus Z790",
+        "MPG X670E Carbon", "PRO B760M-A", "B650 Aorus Elite", "X670 Aorus Master", "Z790 Aorus Master",
+        "MP500 CPU Cooler", "AK620 Zero Dark", "Peerless Assassin 120 SE", "Liquid Freezer III 280", "H6 Flow RGB White",
+        "Lancool 216X", "North Charcoal Black", "O11 Dynamic EVO XL", "NH-D15 chromax.black", "Assassin IV",
+        "BlackWidow V4 Pro", "DeathAdder V3 Pro", "G Pro X Superlight 2", "K70 MAX RGB", "Apex Pro TKL Wireless",
+        "Cloud III Wireless Red", "Virtuoso RGB XT", "Huntsman V3 Pro Tenkeyless", "G915 Lightspeed TKL", "Basilisk V3 Pro White",
+        "Viper V2 Pro Black", "Pro X TKL Wireless", "Ornata V3 X", "Cynosa V2 Chroma", "DeathStalker V2 Pro",
+        "G502 X Plus", "G Pro Mechanical", "K95 RGB Platinum", "Strix Scope II", "Huntsman Mini",
+        "Model O Wireless", "Model D Wireless", "G304 Lightspeed", "Rival 3 Wireless", "Aerox 3 Wireless",
+        "Kraken V3 Pro", "HS80 MAX Wireless", "Cloud Alpha Wireless", "Arctis Nova Pro", "GSP 600",
+        "HyperX QuadCast S", "Blue Yeti Nano", "Wave:3 Condenser", "Seiren V2 Pro", "SM7B Broadcast",
+        "C920 Pro HD", "Brio 4K Stream", "Kiyo Pro Ultra", "Facecam Pro", "Stream Cam 1080p",
+        "Lian Li Uni Fan SL120", "NF-A12x25 PWM", "Silent Wings 4", "T30-120 Fan", "P12 PWM PST",
+        "Commander PRO", "Hub V2 Controller", "Fan Control Box", "PWM Splitter 4-pin", "RGB Controller Hub",
+        "Thermal Grizzly Kryonaut", "MX-6 Thermal Paste", "NT-H2 Compound", "Conductonaut Liquid", "Kooling Monster KTP-8",
+        "Anti-Sag Bracket GPU", "Vertical GPU Mount", "PCIe 4.0 Riser Cable", "SATA 3.0 Cable 6Gbps", "LGA1700 Contact Frame",
+        "AM5 CPU Guard", "PSU Extension Cables", "Custom Sleeved Kit", "Cable Comb Clear", "Magnetic Dust Filter",
+        "PCI Slot Cover", "Thumb Screws Black", "Motherboard Standoffs", "Rubber Grommets", "Cable Ties Velcro",
+        "SSD Heatsink M.2", "RAM Air Cooler", "Chipset Fan 40mm", "VGA Power Adapter", "12VHPWR Cable Mod",
+        "USB-C Hub 7-in-1", "HDMI 2.1 Cable 2m", "DisplayPort 1.4 Cable", "Ethernet Cat6a 5m", "Audio Jack Splitter",
+        "External Enclosure M.2", "Docking Station USB-C", "Card Reader SD/TF", "Bluetooth 5.3 Dongle", "Wi-Fi 7 PCIe Card",
+        "NAS 2-Bay Diskless", "External HDD 4TB", "Portable SSD 1TB", "Flash Drive 256GB", "NAS Enclosure 4-Bay",
+        "UPS 1000VA AVR", "Surge Protector 6 Schuko", "Power Strip 3m", "Battery Backup 1500VA", "Voltage Regulator 2kW",
+        "Mouse Pad XL Gaming", "Desk Mat Extended", "Wrist Rest Ergonomic", "Headphone Stand RGB", "Monitor Light Bar",
+        "Ergonomic Chair Pro", "Gaming Desk 140cm", "Footrest Adjustable", "Cable Management Tray", "PC Stand with Wheels"
     ],
     "manufacturer": [
         "Intel", "AMD", "NVIDIA", "Kingston", "Corsair", "Samsung", "WD", "DeepCool", "MSI", "Gigabyte",
-        "ASUS", "AsRock", "BeQuiet", "Seasonic", "Toshiba", "Crucial", "G.Skill", "Thermalright", "Arctic", "NZXT",
-        "Lian Li", "Fractal Design", "Samsung", "LG", "AOC", "Razer", "Logitech", "SteelSeries", "HyperX", "Corsair",
-        "Intel", "AMD", "NVIDIA", "Kingston", "Corsair", "Samsung", "WD", "DeepCool", "MSI", "Gigabyte",
-        "ASUS", "AsRock", "BeQuiet", "Seasonic", "Toshiba", "Crucial", "G.Skill", "Thermalright", "Arctic", "NZXT"
+        "ASUS", "ASRock", "be quiet!", "Seasonic", "Toshiba", "Crucial", "G.Skill", "Thermalright", "ARCTIC", "NZXT",
+        "Lian Li", "Fractal Design", "LG", "AOC", "Philips", "Benq", "ViewSonic", "Dell", "HP", "Acer",
+        "Razer", "Logitech G", "SteelSeries", "HyperX", "Zowie", "Varmilo", "Ducky", "Keychron", "Epomaker", "Wooting",
+        "Pulsar", "Lamzu", "Ninja", "Finalmouse", "Vaxee", "Sennheiser", "Audio-Technica", "Beyerdynamic", "Shure", "Elgato",
+        "Cooler Master", "Thermaltake", "Phanteks", "Jonsbo", "Antec", "Montech", "XPG", "Patriot", "TeamGroup", "Sabrent",
+        "Silicon Power", "Lexar", "Kioxia", "Seagate", "SanDisk", "Noctua", "ID-Cooling", "Valkyrie", "EKWB", "Alphacool",
+        "SilverStone", "In Win", "Cougar", "Vinga", "Aerocool", "Chieftec", "FSP", "Super Flower", "Lian Li", "Montech",
+        "Biostar", "Colorful", "Maxsun", "Galax", "Palit", "Gainward", "PNY", "PowerColor", "XFX", "Sapphire",
+        "Asus ROG", "TUF Gaming", "MSI MPG", "Gigabyte Aorus", "ASRock Taichi", "Intel Core", "AMD Ryzen", "GeForce RTX", "Radeon RX", "Arc A-Series"
     ],
     "price": [round(5000.0 + i * 45.5, 2) for i in range(1000)], # 1000 числовых вариантов
-    "warranty_period": [12, 24, 36, 60, 120, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12, 24, 36, 60, 12]
+    "warranty_period": [i for i in range(1, 24)]
 }
 
 POOLS_E2 = {
-    "cat_name": [f"Категория оборудования №{i}" for i in range(1, 51)],
-    "cat_description": [f"Техническое описание спецификации и группы устройств #{i} для сборки" for i in range(1, 51)]
+    "cat_name": ["Процессоры", "Материнские платы", "Видеокарты", "Оперативная память RAM", "SSD накопители M.2",
+    "SSD накопители 2.5", "Жесткие диски HDD", "Блоки питания", "Корпуса для ПК", "Системы водяного охлаждения",
+    "Кулеры для процессоров", "Корпусные вентиляторы", "Термоинтерфейсы", "Звуковые карты", "Сетевые карты и адаптеры",
+    "Контроллеры и хабы", "Кабели и переходники", "Аксессуары для сборки", "Мониторы", "Игровые кресла",
+    "Механические клавиатуры", "Мембранные клавиатуры", "Игровые мыши", "Коврики для мыши", "Гарнитуры и наушники",
+    "Микрофоны", "Веб-камеры", "Колонки 2.0 и 2.1", "Игровые контроллеры (геймпады)", "Рули и педали",
+    "VR-гарнитуры", "Внешние боксы для накопителей", "Док-станции", "Источники бесперебойного питания (ИБП)", "Сетевые фильтры",
+    "Маршрутизаторы (Роутеры)", "Wi-Fi адаптеры", "Коммутаторы (Свитчи)", "NAS (Сетевые хранилища)", "Флеш-накопители USB",
+    "Карты памяти", "Кронштейны для мониторов", "Держатели для видеокарт", "Светодиодные ленты и подсветка", "Инструменты для ремонта ПК",
+    "Чистящие средства", "Портативные аккумуляторы (Power Bank)", "Сумки и рюкзаки для ноутбуков", "Подставки для ноутбуков", "Зарядные устройства"],
+    "cat_description": [f"Очень крутое техническое описание номер {i}" for i in range(1, 51)]
 }
 
 POOLS_E3 = {
-    "value_type": ["TEXT", "NUMERIC", "TEXT", "NUMERIC", "TEXT", "NUMERIC", "TEXT", "NUMERIC", "TEXT", "NUMERIC"],
+    "value_type": ["NUMERIC", "TEXT"],
     "charac_name": [f"Параметр характеристики элемента конфигурации {i}" for i in range(1, 51)],
     "is_required": [True, False, True, True, False, True, False, True, False, True],
     "unit": [None, "MB", "MHz", "W", "mm", "kg", "V", "A", "GHz", None]
