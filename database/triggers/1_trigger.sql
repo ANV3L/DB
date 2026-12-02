@@ -40,14 +40,6 @@ BEGIN
     -- Доступен для использования
 
     IF t_exemplar_status = 'in_stock' THEN NULL;
-    ELSIF t_exemplar_status = 'reserved' AND EXISTS (
-        SELECT 1
-        FROM dhcp_store.exemplar_reservation er
-        JOIN dhcp_store.customer_order co ON co.order_id = er.order_id
-        WHERE er.exemplar_id = NEW.exemplar_id AND
-        er.exemp_status = 'active' AND
-        co.configuration_id = t_configuration_id
-    ) THEN NULL;
     ELSE
         RAISE EXCEPTION 'Экземпляр не доступен';
     END IF;
