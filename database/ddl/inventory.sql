@@ -51,7 +51,7 @@ CREATE TABLE dhcp_store.exemplar (
     serial_number VARCHAR(80) NOT NULL,
     arrival_date DATE NOT NULL,
     exemp_location VARCHAR(100),
-    exemp_status VARCHAR(20) NOT NULL DEFAULT 'in_stock' CHECK (exemp_status IN ('in_stock', 'reserved', 'sold', 'defective', 'written_off')),
+    exemp_status VARCHAR(20) NOT NULL DEFAULT 'in_stock' CHECK (exemp_status IN ('in_stock', 'reserved', 'sold', 'defective', 'written_off', 'used')),
     CONSTRAINT pk_exemplar PRIMARY KEY (exemplar_id),
     CONSTRAINT uk_exemplar_serial UNIQUE (serial_number),
     CONSTRAINT fk_exemplar_batch
